@@ -1,5 +1,5 @@
 # De wiki van de basisopdracht
-hieronder kan je zien how onze opstelling van de basisopdracht eruit ziet.
+hieronder kan je zien hoe onze opstelling van de basisopdracht eruit ziet.
 <br>
 wij hebben met pins 2 tot en met 9 aan de lampjes verbonden zodat we die aan en uit konden doen.
 <br>
