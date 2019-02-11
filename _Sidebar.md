@@ -1,7 +1,7 @@
+[Hoe we ons kruispunt hadden bedacht](https://github.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-een-lekker-stopligje/wiki/Hoe-ons-kruispunt-werkt.)
+<br>
 [Home](https://github.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-een-lekker-stopligje/wiki)
 <br>
 [De basisopdracht](https://github.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-een-lekker-stopligje/wiki/De-basis-opdracht)
 <br>
 [De busopdracht](https://github.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-een-lekker-stopligje/wiki/De-busopdracht)
-<br>
-[Hoe we ons kruispunt hadden bedacht](https://github.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-een-lekker-stopligje/wiki/Hoe-ons-kruispunt-werkt.)
