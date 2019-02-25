@@ -5,3 +5,5 @@ Dit is hoe we ons kruispunt voor ogen hadden. We hadden alle wegen een nummer ge
 En we hadden het fietspad van weg 1 naar weg 3 laten lopen.
 <br>
 De eerste buslijn ging ook van weg 1 naar weg 3 en de tweede buslijn ging van weg 2 naar weg 4.
+<br>
+Het voetpad ging over weg 1 heen.
