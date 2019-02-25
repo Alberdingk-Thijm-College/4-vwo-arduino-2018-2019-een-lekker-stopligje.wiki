@@ -7,3 +7,5 @@
 [De busopdracht](https://github.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-een-lekker-stopligje/wiki/De-busopdracht)
 <br>
 [De voetgangersopdracht](https://github.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-een-lekker-stopligje/wiki/De-voetgangersopdracht)
+<br>
+[extra opdracht](https://github.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-een-lekker-stopligje/wiki/Onze-extra-opdracht)
