@@ -1,6 +1,6 @@
 # De wiki van de basisopdracht
-hieronder kan je zien hoe onze opstelling van de basisopdracht eruit ziet.
-<br>
-wij hebben met pins 2 tot en met 9 aan de lampjes verbonden zodat we die aan en uit konden doen.
-<br>
 ![basisopdracht pinout](https://github.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-een-lekker-stopligje/blob/bronnen/beginopdracht.png)
+<br>
+Hieronder kan je zien hoe onze opstelling van de basisopdracht eruit ziet.
+<br>
+Wij hebben met pins 2 tot en met 9 aan de lampjes verbonden zodat we die aan en uit konden doen.
